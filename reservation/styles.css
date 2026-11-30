@@ -7,7 +7,7 @@
   --glass-strong: rgba(255, 255, 255, 0.84);
   --blue: #0a84ff;
   --blue-soft: rgba(10, 132, 255, 0.14);
-  --gold: #a87920;
+  --gold-strong: #8A5F12; /* text-safe gold, 5.28:1 on cream */
 }
 body {
   margin: 0;
@@ -67,7 +67,7 @@ body {
   margin: 0 0 8px;
   font-size: 11px;
   font-weight: 800;
-  color: var(--gold);
+  color: var(--gold-strong);
   letter-spacing: 0;
 }
 .hero h1 {

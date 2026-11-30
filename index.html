@@ -10,6 +10,7 @@
     :root {
       --cream:   #F8F6F1;
       --primary: #C8922A;
+      --primary-strong: #8A5F12; /* text-safe gold, 5.28:1 on cream */
       --navy:    #2B4B8C;
       --dark:    #2D2D2D;
       --mid:     #5C5C5C;
@@ -80,7 +81,7 @@
       white-space: nowrap;
       border: 0;
     }
-    .brand-cat { font-size: 12.5px; color: var(--primary); font-weight: 600; }
+    .brand-cat { font-size: 12.5px; color: var(--primary-strong); font-weight: 600; }
     .tagline   { font-size: 12.5px; color: var(--mid); text-align: center; line-height: 1.8; }
 
     .notice {
@@ -136,7 +137,7 @@
       font-size: 12.5px;
       flex-shrink: 0;
     }
-    .cluster.sasang  .cl-badge { background: #C8922A; color: #fff; }
+    .cluster.sasang  .cl-badge { background: #C8922A; color: #2D2416; }
     .cluster.eomgung .cl-badge { background: #2B4B8C; color: #fff; }
 
     .cl-label { font-family: 'Jua', sans-serif; font-size: 14.5px; }
@@ -270,7 +271,7 @@
     .flogo {
       font-family: 'Jua', sans-serif;
       font-size: 13px;
-      color: #C8922A;
+      color: var(--primary-strong);
     }
     .fcopy {
       font-size: 10px;
